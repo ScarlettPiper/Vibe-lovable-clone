@@ -10,13 +10,16 @@ const Page = () => {
     <div className="flex flex-col max-w-5xl mx-auto w-full">
       <section className="space-y-6 py-[16vh] 2xl:py-48">
         <div className="flex flex-col items-center ">
-          <Image 
+          <div className='flex '>
+            <Image 
             src="/logo.svg"
             alt="Vibe"
             width={50}
             height={50}
-            className="hidden md:block"
+            className="hidden md:block "
           />
+          <h1 className="font-semibold ml-2 text-5xl"><span>Vibe</span></h1>
+          </div>
         </div>
         <h1 className="text-2xl md:text-5xl text-muted-foreground text-center">
           Build something with Vibe
